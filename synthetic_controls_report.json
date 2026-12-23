@@ -1,0 +1,139 @@
+{
+  "fixture": "synthetic development-only; no model inference",
+  "identical_final_frame_sha256": "2c77d84e86137eb8438ae8e5087c0fa8bfa70720148cba84305a9b884c52c210",
+  "simulated_controls": {
+    "oracle": {
+      "joint_success": 6,
+      "cases": 6,
+      "strict_pair_success": 3,
+      "pairs": 3,
+      "wrong_target_actions": 0,
+      "stale_actions": 0,
+      "rows": [
+        {
+          "case_id": "swap-a",
+          "joint_success": true,
+          "failed_fields": []
+        },
+        {
+          "case_id": "swap-b",
+          "joint_success": true,
+          "failed_fields": []
+        },
+        {
+          "case_id": "history-a",
+          "joint_success": true,
+          "failed_fields": []
+        },
+        {
+          "case_id": "history-b",
+          "joint_success": true,
+          "failed_fields": []
+        },
+        {
+          "case_id": "interrupt-a",
+          "joint_success": true,
+          "failed_fields": []
+        },
+        {
+          "case_id": "interrupt-b",
+          "joint_success": true,
+          "failed_fields": []
+        }
+      ]
+    },
+    "final_frame_shortcut": {
+      "joint_success": 5,
+      "cases": 6,
+      "strict_pair_success": 2,
+      "pairs": 3,
+      "wrong_target_actions": 1,
+      "stale_actions": 0,
+      "rows": [
+        {
+          "case_id": "swap-a",
+          "joint_success": true,
+          "failed_fields": []
+        },
+        {
+          "case_id": "swap-b",
+          "joint_success": true,
+          "failed_fields": []
+        },
+        {
+          "case_id": "history-a",
+          "joint_success": true,
+          "failed_fields": []
+        },
+        {
+          "case_id": "history-b",
+          "joint_success": false,
+          "failed_fields": [
+            "spoken_target",
+            "gesture_hit"
+          ]
+        },
+        {
+          "case_id": "interrupt-a",
+          "joint_success": true,
+          "failed_fields": []
+        },
+        {
+          "case_id": "interrupt-b",
+          "joint_success": true,
+          "failed_fields": []
+        }
+      ]
+    },
+    "correct_speech_wrong_gesture": {
+      "joint_success": 1,
+      "cases": 6,
+      "strict_pair_success": 0,
+      "pairs": 3,
+      "wrong_target_actions": 5,
+      "stale_actions": 0,
+      "rows": [
+        {
+          "case_id": "swap-a",
+          "joint_success": false,
+          "failed_fields": [
+            "gesture_hit"
+          ]
+        },
+        {
+          "case_id": "swap-b",
+          "joint_success": false,
+          "failed_fields": [
+            "gesture_hit"
+          ]
+        },
+        {
+          "case_id": "history-a",
+          "joint_success": false,
+          "failed_fields": [
+            "gesture_hit"
+          ]
+        },
+        {
+          "case_id": "history-b",
+          "joint_success": false,
+          "failed_fields": [
+            "gesture_hit"
+          ]
+        },
+        {
+          "case_id": "interrupt-a",
+          "joint_success": false,
+          "failed_fields": [
+            "gesture_hit"
+          ]
+        },
+        {
+          "case_id": "interrupt-b",
+          "joint_success": true,
+          "failed_fields": []
+        }
+      ]
+    }
+  }
+}
